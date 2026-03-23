@@ -5,6 +5,7 @@
 A proposta do site é oferecer um espaço para leitura de cordéis, poemas, textos e outros conteúdos, proporcionando uma leitura rápida e inspiradora para o dia.
 
 Pretendo continuar atualizando o site conforme avanço nos estudos, principalmente adicionando novas funcionalidades usando JavaScript e implementando um sistema para exibir textos aleatórios.
+
 ---
 
 ## 🌐 Acesse o site
