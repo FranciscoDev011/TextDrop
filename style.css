@@ -18,41 +18,40 @@ body{
 
 header{
     background-color: black;
-    min-height: 200px;
+    height: 200px;
     margin: auto;
     color: white;
     text-align: center;
-    padding-top: 20px;
+    padding-top: 32px;
 }
 
 header h1{
-    font-size: 80px;
+    font-size: 60px;
     margin: auto;
 }
 
-header p{
-    font-size: 25px;
+header blockquote, cite{
+    font-size: 22px;
 }
 
 main{
     background-color: white;
     margin: auto;
     min-width: 300px;
-    max-width: 1000px;
+    max-width: 840px;
     box-shadow: 0px 0px 2px 2px black;
 }
 
 section{
-    font: normal 400 30px var(--fonte-txt);
+    font: normal 400 26px var(--fonte-txt);
     line-height: 2em;
-    padding: 50px 0px 50px 30px;
+    padding: 24px 0px 24px 30px;
 }
 
 section.bkg{
-    background: url(images/img2.jpg) no-repeat   center left fixed;
+    background: url(images/img2.jpg) no-repeat center left fixed;
     background-size: cover;
     box-shadow: inset 6px 6px 13px 0px rgba(0, 0, 0, 0.300);
-    min-width: 1000px;
 }
 
 section.bkg > p{
@@ -61,12 +60,11 @@ section.bkg > p{
     display: inline-block;
     border-radius: 8px;
     padding: 4px;
-    width: 400px;
     text-shadow: 1px 1px 0px black;
 }
 
 cite{
-    font-size: 25px;
+    font-size: 22px;
 }
 
 footer{
@@ -76,3 +74,36 @@ footer{
     padding: 10px;
     font-size: 20px;
 }
+
+@media screen and (max-width: 768px) {
+    header{
+        height: 100px;
+        padding: 15px 0px 15px 0px;
+    }
+
+    header h1{
+        font-size: 30px;
+    }
+
+    header blockquote, cite{
+        font-size: 18px;
+    }
+
+    main{
+        min-width: 300px;
+        max-width: 670px;
+    }
+
+    section{
+        font-size: 18px;
+        padding: 20px 0px 20px 20px;
+    }
+
+    section.bkg{
+        background-attachment: scroll;
+    }
+
+    footer{
+        font-size: 14px;
+    }
+}   
